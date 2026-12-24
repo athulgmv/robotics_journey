@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+install/
+log/
+results/
+*.csv
+.env
+*.pem
+*.key
